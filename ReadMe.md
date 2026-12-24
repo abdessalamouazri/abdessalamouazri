@@ -1,17 +1,19 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0f172a,100:0ea5e9&text=Abdessalam%20Ouazri&fontColor=ffffff&fontSize=48&fontAlign=50&fontAlignY=38&desc=Full-Stack%20Engineer%20%E2%80%A2%20AI%20%E2%80%A2%20Cloud&descAlign=50&descAlignY=62&descSize=20&animation=fadeIn&section=header" alt="Banner" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0f172a,100:0ea5e9&text=Abdessalam%20Ouazri&fontColor=ffffff&fontSize=48&fontAlign=50&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Engineer%20%E2%80%A2%20Founder%20of%20maloi.ma&descAlign=50&descAlignY=62&descSize=20&animation=fadeIn&section=header" alt="Banner" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2400&pause=500&color=36BCF7&center=true&vCenter=true&width=620&lines=Building+scalable+products+with+AI+%26+modern+stacks;MERN+%7C+Laravel+%7C+Next.js+%7C+Docker+%7C+K8s;LLM+integrations+%7C+RAG+pipelines+%7C+vector+search" alt="typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2400&pause=500&color=36BCF7&center=true&vCenter=true&width=620&lines=Final-year+AI+%26+Data+Science+student+at+EMSI+Casablanca;Fraud-detection+platform+in+production+at+SRM;Spring+Boot%2FKotlin+%7C+Angular+%7C+Flutter+%7C+Python%2FML;RAG+pipelines+%7C+embeddings+%7C+federated+learning" alt="typing animation" />
 
 </div>
 
 ## About Me
 
-I build data-driven, production-grade web applications with a focus on AI integration and cloud-native architecture. I work across the full stack — from designing typed APIs and resilient backends to shipping polished frontends with CI/CD pipelines.
+Final-year AI & Data Science engineering student at EMSI Casablanca. I founded [maloi.ma](https://maloi.ma), a platform that makes Moroccan law searchable (552 laws, 33,000+ articles), and I built an image-analysis fraud-detection platform that runs in production at SRM Casablanca-Settat.
 
-- LLM-powered features: retrieval, embeddings, prompt orchestration, and evaluation loops
-- Scalable backends with observability, caching, and performance-first design
+- AI & data: RAG pipelines, embeddings, federated learning, big data platforms (Kafka, Spark, Airflow, MLflow)
+- Production engineering: Spring Boot/Kotlin APIs, Angular dashboards, Flutter apps, clean architecture
 - Cloud-native delivery with Docker, Kubernetes, and GitHub Actions
+
+**Open to PFE internship — February to July 2027 — Casablanca.**
 
 ## Tech Stack
 
@@ -33,7 +35,7 @@ I build data-driven, production-grade web applications with a focus on AI integr
 <tr>
 <td width="50%">
 
-### [NeuraPDF](https://github.com/wizli595/NeuraPDF)
+### [NeuraPDF](https://github.com/abdessalamouazri/NeuraPDF)
 Upload PDFs and chat with them using AI-powered natural language queries.
 <br/>
 ![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat&logo=svelte&logoColor=white) ![AI](https://img.shields.io/badge/AI-412991?style=flat&logo=openai&logoColor=white)
@@ -41,7 +43,7 @@ Upload PDFs and chat with them using AI-powered natural language queries.
 </td>
 <td width="50%">
 
-### [ticketing_system](https://github.com/wizli595/ticketing_system)
+### [ticketing_system](https://github.com/abdessalamouazri/ticketing_system)
 Microservices ticketing platform with Next.js, Docker, Kubernetes, and Ingress Nginx.
 <br/>
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Kubernetes](https://img.shields.io/badge/K8s-326CE5?style=flat&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
@@ -51,15 +53,15 @@ Microservices ticketing platform with Next.js, Docker, Kubernetes, and Ingress N
 <tr>
 <td width="50%">
 
-### [TrackerTechV1](https://github.com/wizli595/TrackerTechV1)
-Full-stack asset tracking platform — v1 monorepo with dashboard, mobile, and backend.
+### [taxi-demand-intelligence](https://github.com/abdessalamouazri/taxi-demand-intelligence)
+End-to-end Big Data platform: NYC taxi demand forecasting with Lambda + medallion architecture.
 <br/>
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white) ![Dart](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Spark](https://img.shields.io/badge/Spark-E25A1C?style=flat&logo=apachespark&logoColor=white) ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
 
 </td>
 <td width="50%">
 
-### [contact-backend](https://github.com/wizli595/contact-backend)
+### [contact-backend](https://github.com/abdessalamouazri/contact-backend)
 Graph-based contacts and relationships API built with Neo4j and Clean Architecture.
 <br/>
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=flat&logo=neo4j&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
@@ -69,18 +71,18 @@ Graph-based contacts and relationships API built with Neo4j and Clean Architectu
 <tr>
 <td width="50%">
 
-### [BookRecommender](https://github.com/wizli595/BookRecommender)
-AI-powered book recommendation engine.
+### [infrasentinel](https://github.com/abdessalamouazri/infrasentinel)
+IoT infrastructure monitoring: detects leaks and cracks, localises them, plans inspections.
 <br/>
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![AI](https://img.shields.io/badge/AI-412991?style=flat&logo=openai&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![IoT](https://img.shields.io/badge/LoRaWAN-00A0DF?style=flat&logo=semtech&logoColor=white)
 
 </td>
 <td width="50%">
 
-### [Federated-learning-](https://github.com/wizli595/Federated-learning-)
-Federated learning implementation for privacy-preserving ML.
+### [hospital-fl](https://github.com/abdessalamouazri/hospital-fl)
+Transparent federated learning on heart-disease data across five hospitals.
 <br/>
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![ML](https://img.shields.io/badge/ML-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white) ![Flower](https://img.shields.io/badge/Flower_FL-5A9FD4?style=flat&logoColor=white)
 
 </td>
 </tr>
@@ -90,12 +92,12 @@ Federated learning implementation for privacy-preserving ML.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=wizli595&show_icons=true&hide_border=true&theme=tokyonight&count_private=true" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wizli595&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" height="170" />
+<img src="https://github-readme-stats.vercel.app/api?username=abdessalamouazri&show_icons=true&hide_border=true&theme=tokyonight&count_private=true" height="170" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdessalamouazri&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" height="170" />
 
-<img src="https://streak-stats.demolab.com?user=wizli595&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=abdessalamouazri&theme=tokyonight&hide_border=true" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=wizli595&theme=tokyo-night&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=abdessalamouazri&theme=tokyo-night&hide_border=true" width="100%" />
 
 </div>
 
@@ -104,8 +106,8 @@ Federated learning implementation for privacy-preserving ML.
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdessalam-ouazri-ab4938250/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://wizli-blueprint3.vercel.app)
-[![Email](https://img.shields.io/badge/Email-181717?style=for-the-badge&logo=minutemailer&logoColor=white)](mailto:abdoowizli@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://abdessalamouazri.github.io)
+[![Email](https://img.shields.io/badge/Email-181717?style=for-the-badge&logo=minutemailer&logoColor=white)](mailto:ouazri.abdessalam01@gmail.com)
 [![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@wizli595)
 
 </div>
